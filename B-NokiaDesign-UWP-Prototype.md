@@ -1,6 +1,6 @@
 # NokiaDesign UWP Prototype
 
-# NokiaDesign UWP App — Design & Development Log
+# B. NokiaDesign UWP App — Design & Development Log
 
 ## 1. Project Kickoff
 - **Goal:** Prototype a UWP app for Windows 10 Mobile (SDK 14393) with futuristic design and live site parsing.
